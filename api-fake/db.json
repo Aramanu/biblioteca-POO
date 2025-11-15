@@ -1,0 +1,46 @@
+{
+  "livro": [
+    {
+      "id": "c373",
+      "isbn": "123486",
+      "titulo": "O Senhor dos Anéis2",
+      "autor": "J.R.R. Tolkien",
+      "anoPublicacao": 1978,
+      "status": "Reservado"
+    },
+    {
+      "id": "738c",
+      "isbn": "132687",
+      "titulo": "Eu e a Patroa",
+      "autor": "Enzo",
+      "anoPublicacao": 2024,
+      "status": "reservado"
+    },
+    {
+      "id": "7525",
+      "isbn": "236547",
+      "titulo": "Casa Vida",
+      "autor": "Tuca",
+      "anoPublicacao": 2023,
+      "status": "liberado"
+    }
+  ],
+  "membro": [
+    {
+      "id": "be21",
+      "nome": "Enzo",
+      "endereço": "Rua A, 359",
+      "telefone": 11999999999,
+      "nrMatricula": "MAT003"
+    }
+  ],
+  "emprestimo": [
+    {
+      "id": "1",
+      "idLivro": "",
+      "idMembro": "",
+      "dataEmprestimo": "",
+      "dataDevolucao": ""
+    }
+  ]
+}
